@@ -1,0 +1,38 @@
+
+/*! Slick Carousel v1.5.8 | (c) Ken Wheeler | MIT */
+.slick-slider {
+  position: relative;
+  display: block;
+  box-sizing: border-box;
+  user-select: none;
+  touch-action: pan-y;
+  -webkit-tap-highlight-color: transparent;
+}
+.slick-list {
+  position: relative;
+  overflow: hidden;
+  display: block;
+  margin: 0;
+  padding: 0;
+}
+.slick-list:focus {
+  outline: none;
+}
+.slick-track {
+  display: flex;
+  position: relative;
+  top: 0;
+  left: 0;
+}
+.slick-slide {
+  display: none;
+  float: left;
+  height: 100%;
+  min-height: 1px;
+}
+.slick-initialized .slick-slide {
+  display: block;
+}
+.slick-arrow.slick-hidden {
+  display: none;
+}

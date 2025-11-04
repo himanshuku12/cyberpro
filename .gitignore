@@ -1,0 +1,34 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node / build
+node_modules/
+dist/
+build/
+
+# Env / secrets
+.env
+.env.local
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary files
+*.tmp
+*.temp
+
+# IDE/project files
+*.sublime-workspace
+*.sublime-project
+
+# Ignore compiled/minified files if you want to keep source only
+# Uncomment if you prefer to track minified assets
+# assets/css/*.min.css
+# assets/js/*.min.js

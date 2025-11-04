@@ -1,0 +1,1495 @@
+@media (max-width: 1399.98px) {}
+
+@media (max-width: 1200px) {}
+
+@media (max-width: 1050px) {}
+
+
+
+
+
+
+
+@media (min-width: 767.98px) {
+    .dropdown:hover>.dropdown-menu {
+        display: block;
+    }
+
+}
+
+/* For large screen and above */
+@media (min-width: 992px) {}
+
+
+@media (max-width: 991.98px) {
+
+
+      .home-cyber .nav-ul {
+        display: none;
+    }
+
+    /* Mobile Navbar Collapse */
+    .home-cyber .navbar-collapse {
+        background: linear-gradient(135deg, rgba(0, 0, 0, 0.95) 0%, rgba(15, 52, 96, 0.9) 100%);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border: 1px solid rgba(0, 212, 255, 0.3);
+        border-radius: 15px;
+        margin-top: 1rem;
+        padding: 1rem;
+        box-shadow: 0 8px 32px rgba(0, 212, 255, 0.2);
+    }
+
+    .home-cyber .navbar-collapse.show {
+        animation: slideDown 0.3s ease-out;
+    }
+
+    @keyframes slideDown {
+        from {
+            opacity: 0;
+            transform: translateY(-20px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    /* Mobile Navigation Items */
+    .home-cyber .navbar-nav {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .home-cyber .nav-item {
+        width: 100%;
+    }
+
+    .home-cyber .nav-link {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(0, 212, 255, 0.2);
+        border-radius: 8px;
+        padding: 12px 16px !important;
+        margin: 4px 0;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .home-cyber .nav-link::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(135deg, #00d4ff, #4fc3f7);
+        transition: left 0.3s ease;
+        z-index: -1;
+    }
+
+    .home-cyber .nav-link:hover::before {
+        left: 0;
+    }
+
+    .home-cyber .nav-link:hover {
+        color: #ffffff !important;
+        border-color: #00d4ff;
+        transform: translateX(5px);
+        box-shadow: 0 4px 15px rgba(0, 212, 255, 0.3);
+    }
+
+    /* Mobile Dropdown */
+    .home-cyber .dropdown-menu {
+        background: rgba(0, 0, 0, 0.9);
+        border: 1px solid rgba(0, 212, 255, 0.3);
+        border-radius: 10px;
+        margin-top: 0.5rem;
+        box-shadow: 0 4px 20px rgba(0, 212, 255, 0.2);
+    }
+
+    .home-cyber .dropdown-item {
+        color: #ffffff;
+        padding: 10px 16px;
+        border-radius: 6px;
+        margin: 2px 0px;
+        transition: all 0.3s ease;
+    }
+
+    .home-cyber .dropdown-item:hover {
+        background: rgba(0, 212, 255, 0.2);
+        color: #00d4ff;
+        transform: translateX(5px);
+    }
+
+     .about-cyber-dashboard-container {
+        height: 500px;
+        margin-bottom: 3rem;
+    }
+
+    .about-cyber-terminal {
+        width: 320px;
+    }
+
+    .about-cyber-hexagon {
+        width: 60px;
+        height: 60px;
+        font-size: 1.4rem;
+    }
+
+    .about-cyber-radar-container {
+        width: 160px;
+        height: 160px;
+    }
+
+       .service-cyber-sect {
+        padding: 3rem 0;
+    }
+
+    .service-cyber-card {
+        padding: 1.5rem;
+        margin-bottom: 2rem;
+    }
+
+    .service-cyber-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 1.5rem;
+    }
+
+    .service-cyber-pulse-ring {
+        width: 80px;
+        height: 80px;
+    }
+
+
+     .cyber-content-modern {
+        padding: 0;
+        margin-top: 3rem;
+    }
+
+    .cyber-visual-stack {
+        height: 500px;
+    }
+
+    .section-title-modern {
+        font-size: 2.5rem;
+    }
+
+    .achievement-badge {
+        position: static;
+        margin: 20px auto;
+        width: 200px;
+        height: 160px;
+        margin-top: 60px;
+    }
+
+
+    .testimonials-container {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .featured-testimonial {
+        padding: 1rem;
+    }
+
+    .text-name {
+        font-size: 60px;
+    }
+
+    .section-gap {
+        padding: 60px 0px;
+    }
+
+    .text-name-1 {
+        font-size: 50;
+    }
+
+    .home-cyber .navbar-toggler {
+        border: 2px solid rgba(0, 212, 255, 0.5);
+        border-radius: 8px;
+        padding: 8px 12px;
+        background: rgba(0, 0, 0, 0.3);
+        backdrop-filter: blur(10px);
+        transition: all 0.3s ease;
+    }
+
+    .home-cyber .navbar-toggler:focus {
+        box-shadow: 0 0 0 0.25rem rgba(0, 212, 255, 0.25);
+        border-color: #00d4ff;
+    }
+
+    .home-cyber .navbar-toggler-icon {
+        background-image: none;
+        width: 24px;
+        height: 24px;
+        position: relative;
+    }
+
+    .home-cyber .navbar-toggler i {
+        font-size: 1.2rem;
+        color: #00d4ff;
+        transition: all 0.3s ease;
+    }
+
+    .home-cyber .navbar-toggler[aria-expanded="true"] i {
+        transform: rotate(90deg);
+        color: #ffffff;
+    }
+
+    .home-cyber .navbar-toggler:hover {
+        background: rgba(0, 212, 255, 0.1);
+        border-color: #00d4ff;
+        transform: scale(1.05);
+    }
+}
+
+/* Enhanced Mobile Responsive Design */
+@media (max-width: 768px) {
+      .home-cyber__hero-title {
+        font-size: 2.5rem;
+    }
+
+    .home-cyber__hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .home-cyber__hero-buttons .btn {
+        margin-bottom: 1rem;
+    }
+
+    .home-cyber__security-center {
+        width: 250px;
+        height: 250px;
+    }
+
+    .home-cyber__section-title {
+        font-size: 2rem;
+    }
+
+    .home-cyber__orbit-2 {
+        margin-left: 25px;
+    }
+
+    .home-cyber__orbit-1 {
+        margin-left: 45px;
+    }
+
+
+        .about-cyber-hexagon-system {
+        display: none;
+    }
+
+    .about-cyber-matrix-title {
+        font-size: 2rem;
+    }
+
+    .about-cyber-terminal {
+        position: relative;
+        top: auto;
+        left: auto;
+        width: 100%;
+        margin-bottom: 2rem;
+    }
+
+        .service-cyber-particles {
+        display: none;
+    }
+
+    .service-cyber-sect .display-3 {
+        font-size: 2.5rem;
+    }
+
+    .service-cyber-cta {
+        padding: 2rem 1rem;
+    }
+
+
+     .main-title {
+        font-size: 2rem;
+    }
+
+    .feature-card {
+        padding: 1rem;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .feature-icon {
+        margin: 0 auto 1rem;
+    }
+
+    .cyber-choose-us {
+        padding: 3rem 0;
+    }
+
+
+    .section-title-modern {
+        font-size: 2rem;
+    }
+
+    .cyber-visual-stack {
+        height: 400px;
+    }
+
+    .feature-card-modern {
+        padding: 1.5rem;
+    }
+
+    .security-widgets .widget {
+        position: static;
+        margin: 10px auto;
+        display: block;
+        width: fit-content;
+    }
+
+
+     .testimonial-text p {
+        font-size: 1.1rem;
+    }
+
+    .client-info {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+
+    .testimonial-stats {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+
+     .cyber-team-title {
+        font-size: 2.2rem;
+    }
+
+    .cyber-team-card {
+        margin-bottom: 30px;
+    }
+
+    .cyber-team-image {
+        height: 250px;
+    }
+
+
+     .cyber-blog-main-title {
+        font-size: 2.5rem;
+    }
+
+    .cyber-blog-card {
+        margin-bottom: 30px;
+    }
+
+    .cyber-blog-image {
+        height: 200px;
+    }
+
+    .cyber-blog-meta {
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+    }
+
+     .cyber-title {
+        font-size: 2rem;
+    }
+
+    .cyber-header {
+        padding: 60px 0;
+    }
+
+    .cyber-faq-section {
+        padding: 60px 0;
+    }
+
+    .cyber-hero-image {
+        height: 200px;
+        margin-top: 40px;
+    }
+
+    .cyber-avatar {
+        width: 80px;
+        height: 80px;
+        font-size: 32px;
+    }
+
+    .cyber-tech-bg {
+        width: 150px;
+        height: 150px;
+    }
+
+
+
+      .service-title {
+        font-size: 2.5rem;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+    .features-grid .feature-card,
+    .process-card,
+    .pricing-card {
+        margin-bottom: 2rem;
+    }
+
+    .cyber-dashboard {
+        margin-top: 2rem;
+    }
+
+    .pricing-card.featured {
+        transform: none;
+    }
+
+
+
+     .service-title {
+        font-size: 2.5rem;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+    .feature-card,
+    .process-card,
+    .pricing-card {
+        margin-bottom: 2rem;
+    }
+
+    .cyber-dashboard {
+        margin-top: 2rem;
+    }
+
+    .pricing-card.featured {
+        transform: none;
+    }
+
+    .contact-title {
+        font-size: 2rem;
+    }
+
+    .get-in-touch-section {
+        padding: 60px 0;
+    }
+
+    .contact-info-card:hover {
+        transform: translateY(-5px);
+    }
+
+     .team-member-name {
+        font-size: 2.5rem;
+    }
+
+    .profile-image {
+        width: 200px;
+        height: 200px;
+    }
+
+    .team-stats-row {
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    .team-stats-row .stat-item {
+        min-width: 100px;
+        padding: 1rem 0.5rem;
+    }
+
+    .team-stats-row .stat-number {
+        font-size: 2rem;
+    }
+
+    .profile-social-links {
+        gap: 0.5rem;
+    }
+
+    .profile-social-links .social-link {
+        width: 40px;
+        height: 40px;
+    }
+
+
+        .security-blogs {
+        padding: 60px 0;
+    }
+
+    .security-blogs-title {
+        font-size: 2rem;
+    }
+
+    .featured-blog-content {
+        padding-left: 0;
+        margin-top: 2rem;
+    }
+
+    .featured-blog-title {
+        font-size: 1.5rem;
+    }
+
+    .blog-meta {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: flex-start;
+    }
+
+    .featured-blog-stats {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: flex-start;
+    }
+
+    .security-blog-card {
+        margin-bottom: 2rem;
+    }
+
+    .blog-card-footer {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: flex-start;
+    }
+
+
+        .security-blog-detail {
+        padding: 60px 0;
+    }
+
+    .blog-detail-title {
+        font-size: 2rem;
+    }
+
+    .blog-meta-info {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.5rem;
+    }
+
+    .blog-stats {
+        gap: .7rem;
+    }
+
+    .content-heading {
+        font-size: 1.5rem;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+
+    .highlight-box {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .author-bio-card {
+        flex-direction: column;
+        text-align: center;
+        gap: 1.5rem;
+    }
+
+    .social-buttons {
+        align-items: center;
+    }
+
+    .blog-sidebar {
+        padding-left: 0;
+        margin-top: 3rem;
+    }
+
+    .related-article-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .related-image {
+        width: 100%;
+        height: 150px;
+    }
+
+        /* Global Mobile Styles */
+    .section-gap {
+        padding: 40px 0;
+    }
+
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    /* Typography Mobile */
+    .section-title, .cyber-title, .service-title {
+        font-size: 2rem !important;
+        line-height: 1.2;
+        margin-bottom: 1rem;
+    }
+
+    .section-subtitle {
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+
+    /* Header Tags Mobile */
+    .header-tag {
+        margin-bottom: 1.5rem;
+    }
+
+    .tag-text {
+        font-size: 0.8rem;
+        padding: 8px 16px;
+    }
+
+    /* Hero Section Mobile */
+    .home-cyber__hero-title {
+        font-size: 2.5rem;
+        line-height: 1.2;
+    }
+
+    .home-cyber__hero-buttons {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .home-cyber__hero-buttons .btn {
+        width: 100%;
+        margin-bottom: 0;
+    }
+
+    /* About Section Mobile */
+    .about-cyber-sect {
+        padding: 40px 0;
+    }
+
+    .about-cyber-data-points {
+        display: none;
+        /* Hide floating elements on mobile */
+    }
+
+    /* Features Mobile */
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .feature-card {
+        padding: 1.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .feature-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 1.2rem;
+    }
+
+    /* Services Mobile */
+    .service-card {
+        margin-bottom: 2rem;
+        padding: 1.5rem;
+    }
+
+    .service-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 1.5rem;
+    }
+
+    /* Process Cards Mobile */
+    .process-card {
+        margin-bottom: 2rem;
+        padding: 1.5rem;
+    }
+
+    .process-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 1.5rem;
+    }
+
+    /* Pricing Mobile */
+    .pricing-card {
+        margin-bottom: 2rem;
+        padding: 2rem 1.5rem;
+    }
+
+    .pricing-card.featured {
+        transform: none;
+        margin-bottom: 2rem;
+    }
+
+    .plan-price .amount {
+        font-size: 2.5rem;
+    }
+
+    /* Blog Mobile */
+    .cyber-blog-card {
+        margin-bottom: 2rem;
+    }
+
+    .cyber-blog-title {
+        font-size: 1.3rem;
+        line-height: 1.4;
+    }
+
+    /* Testimonials Mobile */
+    .testimonials-container {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .featured-testimonial {
+        padding: 1.5rem;
+    }
+
+    /* Contact Us Mobile */
+    .security-contact-us {
+        padding: 60px 0;
+    }
+
+    .contact-title {
+        font-size: 2rem;
+    }
+
+    .contact-form-container {
+        padding: 1.5rem;
+    }
+
+    .form-title {
+        font-size: 1.5rem;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .contact-info-wrapper {
+        padding-left: 0;
+        margin-top: 3rem;
+    }
+
+    .contact-item {
+        flex-direction: column;
+        text-align: center;
+        gap: 0.5rem;
+    }
+
+    .emergency-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+
+    .emergency-actions {
+        flex-direction: column;
+    }
+
+    /* FAQ Mobile */
+    .cyber-faqs-container {
+        padding: 40px 0;
+    }
+
+    .accordion-item {
+        margin-bottom: 1rem;
+    }
+
+    /* Footer Mobile */
+    .cyber-footer {
+        padding: 40px 0 20px;
+    }
+
+    .cyber-footer .col-lg-3,
+    .cyber-footer .col-lg-2 {
+        margin-bottom: 2rem;
+    }
+
+    /* Buttons Mobile */
+    .btn, .cta-button-modern, .pricing-btn {
+        padding: 12px 24px;
+        font-size: 0.9rem;
+        width: 100%;
+        text-align: center;
+    }
+
+    /* Cards Mobile */
+    .card, .feature-card, .service-card, .pricing-card {
+        border-radius: 15px;
+    }
+
+    /* Floating Elements Mobile */
+    .floating-particles-bg,
+    .cyber-grid-bg,
+    .cyber-blog-floating-elements {
+        display: none;
+        /* Hide on mobile for performance */
+    }
+
+
+
+      .security-footer {
+        padding: 60px 0 0;
+    }
+
+    .security-brand-container {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .security-stats-grid {
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+    }
+
+    .security-stat-item {
+        padding: 0.75rem;
+    }
+
+    .security-contact-item {
+        flex-direction: column;
+        text-align: center;
+        gap: 0.5rem;
+    }
+
+    .security-social-links {
+        gap: 0.75rem;
+    }
+
+    .security-social-link {
+        width: 45px;
+        height: 45px;
+        font-size: 1.1rem;
+    }
+
+    .security-legal-links {
+        gap: 1rem;
+    }
+
+    .security-copyright-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+
+    .security-copyright-text {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    /* Global Mobile Styles */
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .section-gap {
+        padding: 40px 0px;
+    }
+
+    /* Typography Mobile */
+    .home-cyber__hero-title, .cyber-title, .section-title {
+        font-size: 2.5rem;
+        line-height: 1.2;
+        text-align: center;
+    }
+
+    .home-cyber__section-title {
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    .section-subtitle {
+        font-size: 1rem;
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+
+    /* Hero Section Mobile */
+    .home-cyber__hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1rem;
+    }
+
+    .home-cyber__hero-buttons .btn {
+        margin-bottom: 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    .home-cyber__security-center {
+        width: 250px;
+        height: 250px;
+        margin: 0 auto;
+    }
+
+    /* Buttons Mobile */
+    .home-cyber .btn-main, .btn, .cta-button-modern {
+        padding: 12px 24px;
+        font-size: 0.9rem;
+        width: 100%;
+        text-align: center;
+        margin-bottom: 1rem;
+    }
+
+    /* Cards Mobile */
+    .security-card, .feature-card, .service-card {
+        padding: 1.5rem;
+        margin-bottom: 1.5rem;
+        text-align: center;
+    }
+
+    .security-grid {
+        height: auto;
+        min-height: 400px;
+    }
+
+    /* Support Card Mobile */
+    .support-card {
+        position: static;
+        margin-top: 30px;
+        max-width: 100%;
+        text-align: center;
+    }
+
+    /* Visual Elements Mobile */
+    .cyber-visual-wrapper {
+        height: 400px;
+        margin-top: 30px;
+    }
+
+    .w-150 {
+        width: 120px;
+    }
+
+    .user-pic {
+        margin: 5px;
+        width: 60px;
+        height: 60px;
+    }
+
+    .user-text span {
+        margin-top: 20px;
+        font-size: 0.9rem;
+    }
+
+    /* Grid Layouts Mobile */
+    .row.g-4>.col-lg-4,
+    .row.g-4>.col-lg-6,
+    .row.g-4>.col-md-6 {
+        margin-bottom: 2rem;
+    }
+
+    /* About Page Mobile */
+    .about-content {
+        text-align: center;
+        padding: 1rem;
+    }
+
+    /* Services Page Mobile */
+    .service-detail {
+        padding: 1rem;
+        text-align: center;
+    }
+
+    /* Blog Page Mobile */
+    .blog-card {
+        margin-bottom: 2rem;
+        text-align: center;
+    }
+
+    .blog-title {
+        font-size: 1.3rem;
+        line-height: 1.4;
+    }
+
+    /* Team Page Mobile */
+    .team-card {
+        margin-bottom: 2rem;
+        text-align: center;
+    }
+
+    /* Pricing Page Mobile */
+    .pricing-table {
+        overflow-x: auto;
+    }
+
+    /* Contact Page Mobile */
+    .contact-form {
+        padding: 1rem;
+    }
+
+    .contact-info {
+        margin-top: 2rem;
+        text-align: center;
+    }
+
+}
+
+/* Extra Small Mobile Devices==================================== */
+@media (max-width: 576px) {
+       .home-cyber__hero-title {
+        font-size: 2rem;
+    }
+
+    .home-cyber__cta-content {
+        padding: 2rem;
+    }
+
+
+     .cyber-team-title {
+        font-size: 1.8rem;
+    }
+
+    .social-link {
+        width: 40px;
+        height: 40px;
+        font-size: 16px;
+    }
+
+
+     .cyber-blog-main-title {
+        font-size: 2rem;
+    }
+
+    .cyber-blog-content {
+        padding: 20px;
+    }
+
+    .cyber-blog-btn {
+        padding: 12px 25px;
+        font-size: 0.9rem;
+    }
+
+
+        .cyber-title {
+        font-size: 2rem;
+    }
+
+    .cyber-faq-button {
+        font-size: 14px;
+        padding: 20px;
+    }
+
+    .cyber-faq-content {
+        padding: 20px;
+        font-size: 14px;
+    }
+
+
+
+        .service-title {
+        font-size: 2rem;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+    }
+
+    .service-stats .col-4 {
+        margin-bottom: 1rem;
+    }
+
+
+
+      .service-title {
+        font-size: 2rem;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+    }
+
+    .service-stats .col-4 {
+        margin-bottom: 1rem;
+    }
+
+    .contact-title {
+        font-size: 1.8rem;
+    }
+
+    .cyber-form-wrapper {
+        padding: 1.5rem;
+    }
+
+
+
+     .team-member-name {
+        font-size: 2rem;
+    }
+
+    .profile-image {
+        width: 180px;
+        height: 180px;
+    }
+
+    .team-detail-section {
+        padding: 60px 0;
+    }
+
+    .skills-card, .certifications-card {
+        padding: 1.5rem;
+    }
+
+    .cert-item {
+        flex-direction: column;
+        text-align: center;
+        padding: 1rem;
+    }
+
+    .cert-icon {
+        margin-right: 0;
+        margin-bottom: 1rem;
+    }
+
+
+        .security-blogs-title {
+        font-size: 1.8rem;
+    }
+
+    .featured-blog-container {
+        padding: 1.5rem;
+    }
+
+    .featured-blog-image img {
+        height: 200px;
+    }
+
+    .blog-card-body {
+        padding: 1rem;
+    }
+
+    .blog-image-container {
+        height: 180px;
+    }
+
+
+
+    .blog-detail-title {
+        font-size: 1.8rem;
+    }
+
+    .blog-category-tag {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .image-container img {
+        height: 250px;
+    }
+
+    .lead-paragraph {
+        font-size: 1.1rem;
+    }
+
+    .content-heading {
+        font-size: 1.3rem;
+    }
+
+    .sidebar-widget {
+        padding: 1.5rem;
+    }
+
+    .author-avatar-large {
+        width: 100px;
+        height: 100px;
+    }
+
+    
+    /* Typography Extra Small */
+    .section-title, .cyber-title, .service-title {
+        font-size: 1.8rem !important;
+        line-height: 1.1;
+    }
+
+    .section-subtitle {
+        font-size: 0.9rem;
+    }
+
+    /* Hero Extra Small */
+    .home-cyber__hero-title {
+        font-size: 2rem;
+        line-height: 1.1;
+    }
+
+    /* Container Extra Small */
+    .container {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .section-gap {
+        padding: 30px 0;
+    }
+
+    /* Cards Extra Small */
+    .feature-card, .service-card, .pricing-card, .process-card {
+        padding: 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .feature-icon, .service-icon, .process-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+    }
+
+    /* Pricing Extra Small */
+    .plan-price .amount {
+        font-size: 2rem;
+    }
+
+    .plan-price .currency {
+        font-size: 1.2rem;
+    }
+
+    /* Contact Extra Small */
+    .contact-title {
+        font-size: 1.8rem;
+    }
+
+    .contact-form-container {
+        padding: 1rem;
+    }
+
+    .form-title {
+        font-size: 1.3rem;
+    }
+
+    .contact-info-card, .social-media-card, .emergency-contact-card {
+        padding: 1rem;
+    }
+
+    .contact-submit-btn {
+        padding: 12px 30px;
+        font-size: 0.9rem;
+    }
+
+    /* Blog Extra Small */
+    .cyber-blog-title {
+        font-size: 1.1rem;
+    }
+
+    .cyber-blog-excerpt {
+        font-size: 0.85rem;
+    }
+
+    /* Buttons Extra Small */
+    .btn, .cta-button-modern, .pricing-btn {
+        padding: 10px 20px;
+        font-size: 0.85rem;
+    }
+
+    /* Header Tags Extra Small */
+    .tag-text {
+        font-size: 0.7rem;
+        padding: 6px 12px;
+    }
+
+    /* FAQ Extra Small */
+    .accordion-button {
+        font-size: 0.9rem;
+        padding: 12px 16px;
+    }
+
+    /* Footer Extra Small */
+    .cyber-footer {
+        padding: 30px 0 15px;
+    }
+
+    .cyber-heading {
+        font-size: 1.1rem;
+    }
+
+    .cyber-text, .cyber-contact-text {
+        font-size: 0.85rem;
+    }
+
+
+     .security-footer {
+        padding: 40px 0 0;
+    }
+
+    .security-brand-name {
+        font-size: 1.5rem;
+    }
+
+    .security-brand-tagline {
+        font-size: 0.8rem;
+    }
+
+    .security-footer-title {
+        font-size: 1.1rem;
+    }
+
+    .security-footer-description {
+        font-size: 0.9rem;
+    }
+
+    .security-newsletter {
+        padding: 1rem;
+    }
+
+    .security-input-group {
+        flex-direction: column;
+        border-radius: 10px;
+    }
+
+    .security-newsletter-input {
+        border-bottom: 1px solid rgba(0, 212, 255, 0.3);
+    }
+
+    .security-newsletter-btn {
+        border-radius: 0 0 10px 10px;
+    }
+
+    .security-social-link {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+    }
+
+    /* Global Extra Small */
+    .container {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .section-gap {
+        padding: 30px 0px;
+    }
+
+    /* Typography Extra Small */
+    .home-cyber__hero-title, .cyber-title, .section-title {
+        font-size: 1.8rem;
+        line-height: 1.1;
+    }
+
+    .home-cyber__section-title {
+        font-size: 1.6rem;
+    }
+
+    .section-subtitle {
+        font-size: 0.9rem;
+    }
+
+    /* Hero Extra Small */
+    .home-cyber__cta-content {
+        padding: 1.5rem;
+    }
+
+    /* Buttons Extra Small */
+    .home-cyber .btn-main, .btn, .cta-button-modern {
+        padding: 10px 20px;
+        font-size: 0.8rem;
+        width: 100%;
+        text-align: center;
+    }
+
+    /* Cards Extra Small */
+    .feature-item, .security-card, .service-card {
+        padding: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    .card-icon, .feature-icon, .service-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+    }
+
+    /* Headings Extra Small */
+    .heading {
+        font-size: 2.5rem;
+        text-transform: uppercase;
+        color: var(--heading-color);
+        text-align: center;
+        font-weight: 700;
+        margin-bottom: 1.5rem;
+        line-height: 1.1;
+    }
+
+    /* Visual Elements Extra Small */
+    .w-150 {
+        width: 100px;
+    }
+
+    .user-pic {
+        margin: 3px;
+        width: 50px;
+        height: 50px;
+    }
+
+    .user-text span {
+        margin-top: 15px;
+        font-size: 0.8rem;
+    }
+
+    /* About Page Extra Small */
+    .about-content {
+        padding: 0.5rem;
+    }
+
+    /* Services Page Extra Small */
+    .service-detail {
+        padding: 0.5rem;
+    }
+
+    /* Blog Page Extra Small */
+    .blog-title {
+        font-size: 1.1rem;
+        line-height: 1.3;
+    }
+
+    .blog-excerpt {
+        font-size: 0.85rem;
+    }
+
+    /* Contact Page Extra Small */
+    .contact-form {
+        padding: 0.5rem;
+    }
+
+    /* Form Elements Extra Small */
+    .form-control {
+        padding: 10px 12px;
+        font-size: 0.9rem;
+    }
+
+    .form-label {
+        font-size: 0.85rem;
+    }
+
+    /* Header Tags Extra Small */
+    .header-tag .tag-text {
+        font-size: 0.7rem;
+        padding: 6px 12px;
+    }
+
+    /* Footer Extra Small */
+    .cyber-footer {
+        padding: 30px 0 15px;
+    }
+
+    .cyber-heading {
+        font-size: 1rem;
+    }
+
+    .cyber-text {
+        font-size: 0.8rem;
+    }
+}
+
+
+@media (max-width: 408px) {
+    .social-btn {
+        width: 100%;
+
+    }
+}
+
+@media (max-width: 405px) {
+    .txt-size {
+        font-size: 30px;
+    }
+}
